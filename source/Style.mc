@@ -33,6 +33,11 @@ module Style {
     const X_ALARM   = 0.142;
     const X_WEATHER = 0.858;
 
+    // Vertical nudge for the alarm/weather glyphs, px. Field text is centred
+    // by its full font box, whose descent pushes the digit ink above the row
+    // centre; raise the icons to sit on the ink band.
+    const STATUS_DY = -3;
+
     // -- icon pill boxes ------------------------------------------------------
     const BOX_W    = 122;
     const BOX_H    = 54;
