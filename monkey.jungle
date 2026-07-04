@@ -1,0 +1,5 @@
+project.manifest = manifest.xml
+
+# Default resources & source for all targets
+base.sourcePath = source
+base.resourcePath = resources

@@ -1,0 +1,16 @@
+<resources>
+    <drawables>
+        <bitmap id="LauncherIcon" filename="launcher.png"/>
+        <bitmap id="IconFlame" filename="ic_flame.png" dithering="none"/>
+        <bitmap id="IconHeart" filename="ic_heart.png" dithering="none"/>
+        <bitmap id="IconFoot" filename="ic_foot.png" dithering="none"/>
+        <bitmap id="IconSun" filename="ic_sun.png" dithering="none"/>
+        <bitmap id="IconBatt" filename="ic_batt.png" dithering="none"/>
+        <bitmap id="IconAlarm" filename="ic_alarm.png" dithering="none"/>
+        <bitmap id="IconWSun" filename="ic_wsun.png" dithering="none"/>
+        <bitmap id="IconCloudSun" filename="ic_cloudsun.png" dithering="none"/>
+        <bitmap id="IconCloud" filename="ic_cloud.png" dithering="none"/>
+        <bitmap id="IconRain" filename="ic_rain.png" dithering="none"/>
+        <bitmap id="IconSnow" filename="ic_snow.png" dithering="none"/>
+    </drawables>
+</resources>
