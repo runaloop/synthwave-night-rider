@@ -178,14 +178,14 @@ def main():
     y_date = int(H * Y_DATE)
     text(base, CX, y_date, "01 JUL", C_NUM, F_FIELD, "c", frost=True)
 
-    ax, ay = int(W * X_ALARM), y_date + 5
+    ax, ay = int(W * X_ALARM), y_date
     alarm_im = icon_centered(base, ax, ay, "ic_alarm.png")
     bx = ax + alarm_im.width // 2 + 7
     ImageDraw.Draw(base).rounded_rectangle(
         [bx, ay - 8, bx + 3, ay + 8], radius=1, fill=C_WEEK)
 
     wx = int(W * X_WEATHER)
-    w_im = icon_centered(base, wx, y_date + 5, "ic_cloudsun.png")
+    w_im = icon_centered(base, wx, y_date, "ic_cloudsun.png")
     text(base, wx - w_im.width // 2 - 7, y_date, "18°", C_NUM, F_FIELD, "r",
          frost=True)
 

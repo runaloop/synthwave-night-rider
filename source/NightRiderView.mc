@@ -174,7 +174,7 @@ class NightRiderView extends WatchUi.WatchFace {
         }
         var ic = _icAlarm as WatchUi.BitmapResource;
         var ax = (_w * Style.X_ALARM).toNumber();
-        var ay = yDate + 5;
+        var ay = yDate;
         dc.drawBitmap(ax - ic.getWidth() / 2, ay - ic.getHeight() / 2, ic);
         dc.setColor(Style.ACCENT, Graphics.COLOR_TRANSPARENT);
         var n = alarms > 3 ? 3 : alarms;
@@ -205,7 +205,7 @@ class NightRiderView extends WatchUi.WatchFace {
         }
         var ic = weatherIcon(cond);
         var ax = (_w * Style.X_WEATHER).toNumber();
-        var ay = yDate + 5;
+        var ay = yDate;
         dc.drawBitmap(ax - ic.getWidth() / 2, ay - ic.getHeight() / 2, ic);
         frostField(dc, ax - ic.getWidth() / 2 - 7, yDate,
             temp.format("%d") + "°", Graphics.TEXT_JUSTIFY_RIGHT);
